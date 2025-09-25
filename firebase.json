@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "real-estate-app-23a34",
+          "appId": "1:1090238759054:android:d368bf2ce7e78085b7c9df",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "real-estate-app-23a34",
+          "configurations": {
+            "android": "1:1090238759054:android:d368bf2ce7e78085b7c9df",
+            "ios": "1:1090238759054:ios:3bfb615262f3b419b7c9df",
+            "macos": "1:1090238759054:ios:3bfb615262f3b419b7c9df",
+            "web": "1:1090238759054:web:7c53c9562b259881b7c9df",
+            "windows": "1:1090238759054:web:63337054b4992151b7c9df"
+          }
+        }
+      }
+    }
+  }
+}

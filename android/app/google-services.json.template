@@ -1,0 +1,50 @@
+{
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "your-firebase-project-id",
+    "storage_bucket": "your-firebase-project-id.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:YOUR_APP_ID",
+        "android_client_info": {
+          "package_name": "com.realestate.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "YOUR_OAUTH_CLIENT_ID",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "YOUR_WEB_CLIENT_ID",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+<!-- 
+INSTRUCTIONS:
+1. This is a TEMPLATE file - DO NOT use this directly
+2. Go to Firebase Console (https://console.firebase.google.com/)
+3. Create a new project or select existing project
+4. Add Android app with package name: com.realestate.app
+5. Download the actual google-services.json file
+6. Replace this template file with the downloaded file
+7. Make sure the file is named exactly: google-services.json
+-->

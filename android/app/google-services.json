@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1090238759054",
+    "firebase_url": "https://real-estate-app-23a34-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "real-estate-app-23a34",
+    "storage_bucket": "real-estate-app-23a34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090238759054:android:d368bf2ce7e78085b7c9df",
+        "android_client_info": {
+          "package_name": "com.realestate.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1090238759054-13r9jfclef1ofr41agvsp0rtsoo79pa8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.realestate.app",
+            "certificate_hash": "a3f7421d5387afbd1333b5cfb3e510e79dc5f18b"
+          }
+        },
+        {
+          "client_id": "1090238759054-krt25eksm052ormbnc3prf57ir5jjqii.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPCnCIK7uLFOhL2fL2nnwDRHOIw0Y2TO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1090238759054-krt25eksm052ormbnc3prf57ir5jjqii.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
